@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %}Iniciar Sesión - Agenda de Contactos{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-5">
+    <div class="card shadow-lg border-0 mt-5">
+      <div class="card-header bg-primary text-white">
+        <h4 class="mb-0">🔐 Iniciar Sesión</h4>
+      </div>
+      <div class="card-body p-4">
+        <form method="post" novalidate>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Email</label>
+            <input class="form-control" name="correo" type="email" required placeholder="tu@email.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Contraseña</label>
+            <input class="form-control" name="contrasena" type="password" required placeholder="Ingresa tu contraseña">
+          </div>
+          <button class="btn btn-primary w-100 mb-2" type="submit">Entrar</button>
+          <a class="btn btn-outline-secondary w-100" href="{{ url_for('registro') }}">¿No tienes cuenta? Regístrate</a>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
